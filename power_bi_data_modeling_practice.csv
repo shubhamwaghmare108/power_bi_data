@@ -1,0 +1,601 @@
+OrderLineID,OrderID,OrderDate,CustomerID,CustomerName,CustomerCity,CustomerState,ProductID,ProductName,Subcategory,Category,UnitPrice,UnitCost,Quantity,DiscountPct,DiscountAmount,SalesAmount,TotalCost,StoreID,StoreName,StoreCity,StoreRegion,SalesChannel,PaymentMethod
+OL00001,ORD10001,2025-11-24,C002,Priya Patel,Pune,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S003,Indore Square,Indore,Central,Phone,UPI
+OL00002,ORD10001,2025-12-13,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,2,0.0,0.0,598.0,260,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00003,ORD10002,2025-04-22,C004,Sneha Joshi,Nashik,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.0,0.0,299.0,130,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00004,ORD10002,2025-08-03,C004,Sneha Joshi,Nashik,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00005,ORD10003,2025-06-24,C005,Vikram Singh,Bhopal,Madhya Pradesh,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.05,159.8,3036.2,1560,S002,Pune Mall,Pune,West,Online,UPI
+OL00006,ORD10003,2025-07-14,C002,Priya Patel,Pune,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.0,0.0,3798.0,2100,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00007,ORD10004,2025-10-02,C002,Priya Patel,Pune,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,2,0.2,3400.0,13600.0,11800,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00008,ORD10004,2025-10-23,C004,Sneha Joshi,Nashik,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.0,0.0,1599.0,850,S001,Nagpur Central,Nagpur,West,In-Store,UPI
+OL00009,ORD10005,2025-04-30,C014,Pooja Deshmukh,Amravati,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.2,13000.0,52000.0,51500,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00010,ORD10005,2025-07-09,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.2,999.6,3998.4,2900,S003,Indore Square,Indore,Central,Phone,UPI
+OL00011,ORD10006,2025-11-08,C011,Arjun Gupta,Delhi,Delhi,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.0,0.0,1598.0,780,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00012,ORD10006,2025-05-19,C015,Aditya Iyer,Chennai,Tamil Nadu,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.05,24.95,474.05,210,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00013,ORD10007,2025-01-17,C013,Dev Malhotra,Jaipur,Rajasthan,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00014,ORD10007,2025-04-19,C011,Arjun Gupta,Delhi,Delhi,P008,Study Desk,Furniture,Office,7200,4800,3,0.2,4320.0,17280.0,14400,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00015,ORD10008,2025-05-16,C003,Rahul Verma,Indore,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.2,999.6,3998.4,2900,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00016,ORD10008,2025-10-26,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,5,0.0,0.0,9495.0,5250,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00017,ORD10009,2025-02-16,C013,Dev Malhotra,Jaipur,Rajasthan,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00018,ORD10009,2025-11-02,C002,Priya Patel,Pune,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,2,0.1,1700.0,15300.0,11800,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00019,ORD10010,2025-10-11,C014,Pooja Deshmukh,Amravati,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.15,15600.0,88400.0,82000,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00020,ORD10010,2025-02-27,C005,Vikram Singh,Bhopal,Madhya Pradesh,P007,Office Chair,Furniture,Office,8500,5900,2,0.2,3400.0,13600.0,11800,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00021,ORD10011,2025-09-14,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.2,639.2,2556.8,1560,S005,Delhi Market,Delhi,North,In-Store,Cash
+OL00022,ORD10011,2025-11-08,C004,Sneha Joshi,Nashik,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.15,359.55,2037.45,1170,S003,Indore Square,Indore,Central,Phone,UPI
+OL00023,ORD10012,2025-11-03,C006,Ananya Rao,Hyderabad,Telangana,P008,Study Desk,Furniture,Office,7200,4800,1,0.05,360.0,6840.0,4800,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00024,ORD10012,2025-01-30,C004,Sneha Joshi,Nashik,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.1,980.0,8820.0,7600,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00025,ORD10013,2025-03-06,C003,Rahul Verma,Indore,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,4,0.0,0.0,1996.0,840,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00026,ORD10013,2025-11-07,C007,Karan Mehta,Mumbai,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.2,1499.4,5997.6,4350,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00027,ORD10014,2025-07-24,C011,Arjun Gupta,Delhi,Delhi,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00028,ORD10014,2025-05-07,C004,Sneha Joshi,Nashik,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.15,9750.0,55250.0,51500,S003,Indore Square,Indore,Central,Online,Cash
+OL00029,ORD10015,2025-04-23,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.0,0.0,65000.0,51500,S001,Nagpur Central,Nagpur,West,In-Store,UPI
+OL00030,ORD10015,2025-09-21,C004,Sneha Joshi,Nashik,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00031,ORD10016,2025-10-23,C008,Isha Kulkarni,Aurangabad,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.0,0.0,7497.0,4350,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00032,ORD10016,2025-12-04,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00033,ORD10017,2025-02-01,C007,Karan Mehta,Mumbai,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,3,0.0,0.0,4797.0,2550,S003,Indore Square,Indore,Central,Online,Credit Card
+OL00034,ORD10017,2025-04-08,C009,Rohan Das,Kolkata,West Bengal,P008,Study Desk,Furniture,Office,7200,4800,1,0.05,360.0,6840.0,4800,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00035,ORD10018,2025-02-08,C008,Isha Kulkarni,Aurangabad,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.15,44.85,254.15,130,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00036,ORD10018,2025-05-02,C003,Rahul Verma,Indore,Madhya Pradesh,P007,Office Chair,Furniture,Office,8500,5900,2,0.1,1700.0,15300.0,11800,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00037,ORD10019,2025-07-14,C001,Aarav Sharma,Nagpur,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,4,0.1,3400.0,30600.0,23600,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00038,ORD10019,2025-12-23,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,1,0.05,14.95,284.05,130,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00039,ORD10020,2025-10-24,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,2,0.0,0.0,598.0,260,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00040,ORD10020,2025-09-02,C009,Rohan Das,Kolkata,West Bengal,P009,Notebook Pack,Stationery,Office,299,130,1,0.15,44.85,254.15,130,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00041,ORD10021,2025-02-05,C010,Meera Nair,Bengaluru,Karnataka,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.15,9750.0,55250.0,51500,S002,Pune Mall,Pune,West,Online,Cash
+OL00042,ORD10021,2025-11-01,C001,Aarav Sharma,Nagpur,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.15,1470.0,8330.0,7600,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00043,ORD10022,2025-06-11,C015,Aditya Iyer,Chennai,Tamil Nadu,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.05,1150.0,21850.0,17400,S002,Pune Mall,Pune,West,Online,Debit Card
+OL00044,ORD10022,2025-07-22,C003,Rahul Verma,Indore,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.0,0.0,998.0,420,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00045,ORD10023,2025-11-15,C010,Meera Nair,Bengaluru,Karnataka,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00046,ORD10023,2025-06-28,C015,Aditya Iyer,Chennai,Tamil Nadu,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.0,0.0,65000.0,51500,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00047,ORD10024,2025-12-27,C005,Vikram Singh,Bhopal,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,1,0.15,1470.0,8330.0,7600,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00048,ORD10024,2025-03-10,C005,Vikram Singh,Bhopal,Madhya Pradesh,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00049,ORD10025,2025-11-06,C004,Sneha Joshi,Nashik,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.2,319.8,1279.2,850,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00050,ORD10025,2025-09-08,C005,Vikram Singh,Bhopal,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.05,5200.0,98800.0,82000,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00051,ORD10026,2025-06-20,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.1,79.9,719.1,390,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00052,ORD10026,2025-10-15,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,4,0.2,52000.0,208000.0,206000,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00053,ORD10027,2025-01-19,C014,Pooja Deshmukh,Amravati,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.1,379.8,3418.2,2100,S005,Delhi Market,Delhi,North,Online,UPI
+OL00054,ORD10027,2025-06-07,C006,Ananya Rao,Hyderabad,Telangana,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S003,Indore Square,Indore,Central,Phone,UPI
+OL00055,ORD10028,2025-07-01,C013,Dev Malhotra,Jaipur,Rajasthan,P009,Notebook Pack,Stationery,Office,299,130,5,0.2,299.0,1196.0,650,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00056,ORD10028,2025-03-25,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.2,159.8,639.2,390,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00057,ORD10029,2025-12-09,C014,Pooja Deshmukh,Amravati,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.2,319.8,1279.2,850,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00058,ORD10029,2025-01-20,C014,Pooja Deshmukh,Amravati,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.1,720.0,6480.0,4800,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00059,ORD10030,2025-04-27,C004,Sneha Joshi,Nashik,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.05,2600.0,49400.0,41000,S002,Pune Mall,Pune,West,Online,Debit Card
+OL00060,ORD10030,2025-06-29,C011,Arjun Gupta,Delhi,Delhi,P009,Notebook Pack,Stationery,Office,299,130,2,0.15,89.7,508.3,260,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00061,ORD10031,2025-03-01,C015,Aditya Iyer,Chennai,Tamil Nadu,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.05,1150.0,21850.0,17400,S002,Pune Mall,Pune,West,Online,UPI
+OL00062,ORD10031,2025-11-02,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.15,284.85,1614.15,1050,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00063,ORD10032,2025-10-23,C004,Sneha Joshi,Nashik,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00064,ORD10032,2025-12-18,C012,Kavya Shah,Ahmedabad,Gujarat,P012,Backpack,Bags,Lifestyle,1599,850,1,0.0,0.0,1599.0,850,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00065,ORD10033,2025-11-16,C006,Ananya Rao,Hyderabad,Telangana,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.05,49.9,948.1,420,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00066,ORD10033,2025-12-08,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.15,569.7,3228.3,2100,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00067,ORD10034,2025-08-04,C011,Arjun Gupta,Delhi,Delhi,P007,Office Chair,Furniture,Office,8500,5900,2,0.05,850.0,16150.0,11800,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00068,ORD10034,2025-01-01,C005,Vikram Singh,Bhopal,Madhya Pradesh,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.15,1725.0,9775.0,8700,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00069,ORD10035,2025-08-27,C008,Isha Kulkarni,Aurangabad,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.2,2880.0,11520.0,9600,S002,Pune Mall,Pune,West,Online,UPI
+OL00070,ORD10035,2025-05-26,C009,Rohan Das,Kolkata,West Bengal,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.0,0.0,499.0,210,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00071,ORD10036,2025-04-26,C013,Dev Malhotra,Jaipur,Rajasthan,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00072,ORD10036,2025-02-07,C008,Isha Kulkarni,Aurangabad,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.2,1700.0,6800.0,5900,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00073,ORD10037,2025-07-24,C004,Sneha Joshi,Nashik,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.0,0.0,2397.0,1170,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00074,ORD10037,2025-04-01,C013,Dev Malhotra,Jaipur,Rajasthan,P012,Backpack,Bags,Lifestyle,1599,850,2,0.15,479.7,2718.3,1700,S005,Delhi Market,Delhi,North,Online,UPI
+OL00075,ORD10038,2025-08-22,C003,Rahul Verma,Indore,Madhya Pradesh,P008,Study Desk,Furniture,Office,7200,4800,5,0.15,5400.0,30600.0,24000,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00076,ORD10038,2025-11-10,C014,Pooja Deshmukh,Amravati,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.15,239.85,1359.15,850,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00077,ORD10039,2025-09-01,C008,Isha Kulkarni,Aurangabad,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.05,1725.0,32775.0,26100,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00078,ORD10039,2025-11-17,C004,Sneha Joshi,Nashik,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.05,575.0,10925.0,8700,S004,Hyderabad Hub,Hyderabad,South,Online,Debit Card
+OL00079,ORD10040,2025-06-21,C006,Ananya Rao,Hyderabad,Telangana,P009,Notebook Pack,Stationery,Office,299,130,1,0.0,0.0,299.0,130,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00080,ORD10040,2025-12-28,C004,Sneha Joshi,Nashik,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.15,9750.0,55250.0,51500,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00081,ORD10041,2025-02-01,C004,Sneha Joshi,Nashik,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,4,0.15,5100.0,28900.0,23600,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00082,ORD10041,2025-10-22,C007,Karan Mehta,Mumbai,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,4,0.05,1440.0,27360.0,19200,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00083,ORD10042,2025-10-03,C012,Kavya Shah,Ahmedabad,Gujarat,P012,Backpack,Bags,Lifestyle,1599,850,3,0.0,0.0,4797.0,2550,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00084,ORD10042,2025-05-20,C007,Karan Mehta,Mumbai,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.2,1440.0,5760.0,4800,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00085,ORD10043,2025-03-26,C014,Pooja Deshmukh,Amravati,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,5,0.15,5400.0,30600.0,24000,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00086,ORD10043,2025-10-31,C010,Meera Nair,Bengaluru,Karnataka,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00087,ORD10044,2025-04-04,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.1,1150.0,10350.0,8700,S004,Hyderabad Hub,Hyderabad,South,In-Store,Debit Card
+OL00088,ORD10044,2025-07-14,C005,Vikram Singh,Bhopal,Madhya Pradesh,P007,Office Chair,Furniture,Office,8500,5900,3,0.1,2550.0,22950.0,17700,S003,Indore Square,Indore,Central,Online,Cash
+OL00089,ORD10045,2025-01-27,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.2,1499.4,5997.6,4350,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00090,ORD10045,2025-05-07,C004,Sneha Joshi,Nashik,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00091,ORD10046,2025-10-16,C004,Sneha Joshi,Nashik,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,3,0.0,0.0,21600.0,14400,S003,Indore Square,Indore,Central,Phone,Cash
+OL00092,ORD10046,2025-02-28,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.0,0.0,799.0,390,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00093,ORD10047,2025-12-13,C015,Aditya Iyer,Chennai,Tamil Nadu,P007,Office Chair,Furniture,Office,8500,5900,4,0.0,0.0,34000.0,23600,S004,Hyderabad Hub,Hyderabad,South,Online,Cash
+OL00094,ORD10047,2025-12-20,C014,Pooja Deshmukh,Amravati,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.05,24.95,474.05,210,S002,Pune Mall,Pune,West,Phone,Cash
+OL00095,ORD10048,2025-03-03,C013,Dev Malhotra,Jaipur,Rajasthan,P010,Printer,Printers,Electronics,9800,7600,1,0.1,980.0,8820.0,7600,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00096,ORD10048,2025-02-05,C009,Rohan Das,Kolkata,West Bengal,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00097,ORD10049,2025-08-10,C006,Ananya Rao,Hyderabad,Telangana,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.1,99.8,898.2,420,S004,Hyderabad Hub,Hyderabad,South,Online,Cash
+OL00098,ORD10049,2025-11-30,C005,Vikram Singh,Bhopal,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,3,0.1,2940.0,26460.0,22800,S005,Delhi Market,Delhi,North,In-Store,Cash
+OL00099,ORD10050,2025-05-18,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.1,249.9,2249.1,1450,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00100,ORD10050,2025-10-19,C010,Meera Nair,Bengaluru,Karnataka,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00101,ORD10051,2025-09-07,C004,Sneha Joshi,Nashik,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.15,284.85,1614.15,1050,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00102,ORD10051,2025-10-12,C001,Aarav Sharma,Nagpur,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.2,59.8,239.2,130,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00103,ORD10052,2025-10-12,C013,Dev Malhotra,Jaipur,Rajasthan,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.1,499.8,4498.2,2900,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00104,ORD10052,2025-02-17,C005,Vikram Singh,Bhopal,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.05,249.9,4748.1,2900,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00105,ORD10053,2025-07-08,C008,Isha Kulkarni,Aurangabad,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.2,59.8,239.2,130,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00106,ORD10053,2025-06-30,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S003,Indore Square,Indore,Central,Online,Credit Card
+OL00107,ORD10054,2025-06-11,C002,Priya Patel,Pune,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,4,0.2,1279.2,5116.8,3400,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00108,ORD10054,2025-04-21,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,2,0.15,2160.0,12240.0,9600,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00109,ORD10055,2025-02-21,C014,Pooja Deshmukh,Amravati,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00110,ORD10055,2025-12-29,C009,Rohan Das,Kolkata,West Bengal,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.0,0.0,799.0,390,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00111,ORD10056,2025-12-24,C003,Rahul Verma,Indore,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.0,0.0,499.0,210,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00112,ORD10056,2025-08-29,C008,Isha Kulkarni,Aurangabad,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00113,ORD10057,2025-02-28,C014,Pooja Deshmukh,Amravati,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00114,ORD10057,2025-03-19,C003,Rahul Verma,Indore,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S003,Indore Square,Indore,Central,Online,Cash
+OL00115,ORD10058,2025-08-02,C010,Meera Nair,Bengaluru,Karnataka,P010,Printer,Printers,Electronics,9800,7600,1,0.15,1470.0,8330.0,7600,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00116,ORD10058,2025-08-15,C005,Vikram Singh,Bhopal,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,1,0.15,1470.0,8330.0,7600,S004,Hyderabad Hub,Hyderabad,South,Online,Cash
+OL00117,ORD10059,2025-02-20,C013,Dev Malhotra,Jaipur,Rajasthan,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00118,ORD10059,2025-03-30,C009,Rohan Das,Kolkata,West Bengal,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.1,6500.0,58500.0,51500,S002,Pune Mall,Pune,West,Phone,Cash
+OL00119,ORD10060,2025-08-29,C005,Vikram Singh,Bhopal,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.05,2600.0,49400.0,41000,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00120,ORD10060,2025-02-06,C011,Arjun Gupta,Delhi,Delhi,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.2,1499.4,5997.6,4350,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00121,ORD10061,2025-08-06,C002,Priya Patel,Pune,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,2,0.05,29.9,568.1,260,S002,Pune Mall,Pune,West,Online,UPI
+OL00122,ORD10061,2025-01-31,C003,Rahul Verma,Indore,Madhya Pradesh,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.15,3450.0,19550.0,17400,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00123,ORD10062,2025-03-05,C008,Isha Kulkarni,Aurangabad,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.05,159.9,3038.1,1700,S003,Indore Square,Indore,Central,Phone,Cash
+OL00124,ORD10062,2025-09-10,C008,Isha Kulkarni,Aurangabad,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.1,6500.0,58500.0,51500,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00125,ORD10063,2025-11-06,C005,Vikram Singh,Bhopal,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.2,10400.0,41600.0,41000,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00126,ORD10063,2025-01-11,C013,Dev Malhotra,Jaipur,Rajasthan,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.0,0.0,998.0,420,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00127,ORD10064,2025-11-30,C008,Isha Kulkarni,Aurangabad,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,5,0.1,5750.0,51750.0,43500,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00128,ORD10064,2025-02-16,C008,Isha Kulkarni,Aurangabad,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00129,ORD10065,2025-06-18,C007,Karan Mehta,Mumbai,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.1,159.9,1439.1,850,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00130,ORD10065,2025-08-21,C002,Priya Patel,Pune,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.1,189.9,1709.1,1050,S003,Indore Square,Indore,Central,Phone,UPI
+OL00131,ORD10066,2025-12-03,C014,Pooja Deshmukh,Amravati,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.0,0.0,299.0,130,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00132,ORD10066,2025-11-15,C013,Dev Malhotra,Jaipur,Rajasthan,P008,Study Desk,Furniture,Office,7200,4800,3,0.0,0.0,21600.0,14400,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00133,ORD10067,2025-03-09,C015,Aditya Iyer,Chennai,Tamil Nadu,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.1,3450.0,31050.0,26100,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00134,ORD10067,2025-11-19,C010,Meera Nair,Bengaluru,Karnataka,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00135,ORD10068,2025-02-17,C004,Sneha Joshi,Nashik,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,4,0.2,52000.0,208000.0,206000,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00136,ORD10068,2025-05-30,C009,Rohan Das,Kolkata,West Bengal,P012,Backpack,Bags,Lifestyle,1599,850,1,0.1,159.9,1439.1,850,S003,Indore Square,Indore,Central,In-Store,Credit Card
+OL00137,ORD10069,2025-08-22,C009,Rohan Das,Kolkata,West Bengal,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.15,119.85,679.15,390,S004,Hyderabad Hub,Hyderabad,South,Phone,Credit Card
+OL00138,ORD10069,2025-02-05,C005,Vikram Singh,Bhopal,Madhya Pradesh,P007,Office Chair,Furniture,Office,8500,5900,4,0.15,5100.0,28900.0,23600,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00139,ORD10070,2025-05-25,C012,Kavya Shah,Ahmedabad,Gujarat,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.2,4600.0,18400.0,17400,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00140,ORD10070,2025-08-17,C009,Rohan Das,Kolkata,West Bengal,P008,Study Desk,Furniture,Office,7200,4800,1,0.15,1080.0,6120.0,4800,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00141,ORD10071,2025-06-14,C014,Pooja Deshmukh,Amravati,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.0,0.0,4998.0,2900,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00142,ORD10071,2025-06-12,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,1,0.2,1440.0,5760.0,4800,S004,Hyderabad Hub,Hyderabad,South,Phone,Credit Card
+OL00143,ORD10072,2025-09-11,C001,Aarav Sharma,Nagpur,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.05,159.8,3036.2,1560,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00144,ORD10072,2025-02-21,C009,Rohan Das,Kolkata,West Bengal,P008,Study Desk,Furniture,Office,7200,4800,2,0.1,1440.0,12960.0,9600,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00145,ORD10073,2025-02-08,C008,Isha Kulkarni,Aurangabad,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.1,2300.0,20700.0,17400,S003,Indore Square,Indore,Central,Phone,UPI
+OL00146,ORD10073,2025-06-18,C014,Pooja Deshmukh,Amravati,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.05,24.95,474.05,210,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00147,ORD10074,2025-10-05,C001,Aarav Sharma,Nagpur,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.2,1960.0,7840.0,7600,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00148,ORD10074,2025-02-16,C007,Karan Mehta,Mumbai,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.2,13000.0,52000.0,51500,S001,Nagpur Central,Nagpur,West,In-Store,UPI
+OL00149,ORD10075,2025-01-24,C006,Ananya Rao,Hyderabad,Telangana,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.1,5200.0,46800.0,41000,S003,Indore Square,Indore,Central,Online,Credit Card
+OL00150,ORD10075,2025-09-29,C007,Karan Mehta,Mumbai,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00151,ORD10076,2025-11-14,C011,Arjun Gupta,Delhi,Delhi,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,4,0.0,0.0,9996.0,5800,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00152,ORD10076,2025-11-23,C005,Vikram Singh,Bhopal,Madhya Pradesh,P008,Study Desk,Furniture,Office,7200,4800,2,0.1,1440.0,12960.0,9600,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00153,ORD10077,2025-03-22,C002,Priya Patel,Pune,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,5,0.05,1800.0,34200.0,24000,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00154,ORD10077,2025-12-20,C005,Vikram Singh,Bhopal,Madhya Pradesh,P008,Study Desk,Furniture,Office,7200,4800,1,0.1,720.0,6480.0,4800,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00155,ORD10078,2025-05-02,C007,Karan Mehta,Mumbai,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,2,0.2,3920.0,15680.0,15200,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00156,ORD10078,2025-12-04,C007,Karan Mehta,Mumbai,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.2,4600.0,18400.0,17400,S001,Nagpur Central,Nagpur,West,Phone,UPI
+OL00157,ORD10079,2025-11-07,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,3,0.0,0.0,21600.0,14400,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00158,ORD10079,2025-04-23,C011,Arjun Gupta,Delhi,Delhi,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.2,499.8,1999.2,1450,S005,Delhi Market,Delhi,North,Phone,Credit Card
+OL00159,ORD10080,2025-11-18,C002,Priya Patel,Pune,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00160,ORD10080,2025-07-06,C012,Kavya Shah,Ahmedabad,Gujarat,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.05,159.8,3036.2,1560,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00161,ORD10081,2025-03-31,C004,Sneha Joshi,Nashik,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.05,119.85,2277.15,1170,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00162,ORD10081,2025-05-20,C014,Pooja Deshmukh,Amravati,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.1,319.6,2876.4,1560,S003,Indore Square,Indore,Central,In-Store,Debit Card
+OL00163,ORD10082,2025-02-28,C008,Isha Kulkarni,Aurangabad,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.0,0.0,195000.0,154500,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00164,ORD10082,2025-10-13,C006,Ananya Rao,Hyderabad,Telangana,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.15,9750.0,55250.0,51500,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00165,ORD10083,2025-07-08,C011,Arjun Gupta,Delhi,Delhi,P012,Backpack,Bags,Lifestyle,1599,850,2,0.2,639.6,2558.4,1700,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00166,ORD10083,2025-12-12,C004,Sneha Joshi,Nashik,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.15,2160.0,12240.0,9600,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00167,ORD10084,2025-04-24,C011,Arjun Gupta,Delhi,Delhi,P002,Laptop 15-inch,Computers,Electronics,65000,51500,4,0.05,13000.0,247000.0,206000,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00168,ORD10084,2025-03-01,C003,Rahul Verma,Indore,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.1,5200.0,46800.0,41000,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00169,ORD10085,2025-05-01,C015,Aditya Iyer,Chennai,Tamil Nadu,P009,Notebook Pack,Stationery,Office,299,130,1,0.05,14.95,284.05,130,S002,Pune Mall,Pune,West,Phone,Cash
+OL00170,ORD10085,2025-08-03,C010,Meera Nair,Bengaluru,Karnataka,P012,Backpack,Bags,Lifestyle,1599,850,3,0.2,959.4,3837.6,2550,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00171,ORD10086,2025-11-12,C007,Karan Mehta,Mumbai,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00172,ORD10086,2025-05-01,C014,Pooja Deshmukh,Amravati,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,5,0.05,474.75,9020.25,5250,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00173,ORD10087,2025-02-01,C007,Karan Mehta,Mumbai,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,4,0.1,4600.0,41400.0,34800,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00174,ORD10087,2025-11-25,C011,Arjun Gupta,Delhi,Delhi,P010,Printer,Printers,Electronics,9800,7600,1,0.05,490.0,9310.0,7600,S001,Nagpur Central,Nagpur,West,Online,Credit Card
+OL00175,ORD10088,2025-10-17,C004,Sneha Joshi,Nashik,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.0,0.0,65000.0,51500,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00176,ORD10088,2025-03-17,C013,Dev Malhotra,Jaipur,Rajasthan,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00177,ORD10089,2025-05-09,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.0,0.0,1598.0,780,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00178,ORD10089,2025-07-03,C013,Dev Malhotra,Jaipur,Rajasthan,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00179,ORD10090,2025-03-06,C012,Kavya Shah,Ahmedabad,Gujarat,P007,Office Chair,Furniture,Office,8500,5900,1,0.0,0.0,8500.0,5900,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00180,ORD10090,2025-07-05,C009,Rohan Das,Kolkata,West Bengal,P010,Printer,Printers,Electronics,9800,7600,2,0.0,0.0,19600.0,15200,S001,Nagpur Central,Nagpur,West,Phone,UPI
+OL00181,ORD10091,2025-12-04,C009,Rohan Das,Kolkata,West Bengal,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00182,ORD10091,2025-07-25,C007,Karan Mehta,Mumbai,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.1,99.8,898.2,420,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00183,ORD10092,2025-06-14,C010,Meera Nair,Bengaluru,Karnataka,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.15,119.85,679.15,390,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00184,ORD10092,2025-10-08,C012,Kavya Shah,Ahmedabad,Gujarat,P006,USB-C Hub,Accessories,Electronics,1899,1050,5,0.15,1424.25,8070.75,5250,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00185,ORD10093,2025-09-16,C010,Meera Nair,Bengaluru,Karnataka,P007,Office Chair,Furniture,Office,8500,5900,3,0.0,0.0,25500.0,17700,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00186,ORD10093,2025-04-21,C007,Karan Mehta,Mumbai,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.1,720.0,6480.0,4800,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00187,ORD10094,2025-02-18,C006,Ananya Rao,Hyderabad,Telangana,P007,Office Chair,Furniture,Office,8500,5900,2,0.05,850.0,16150.0,11800,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00188,ORD10094,2025-02-04,C002,Priya Patel,Pune,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.2,13000.0,52000.0,51500,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00189,ORD10095,2025-03-08,C009,Rohan Das,Kolkata,West Bengal,P001,Laptop 14-inch,Computers,Electronics,52000,41000,4,0.15,31200.0,176800.0,164000,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00190,ORD10095,2025-07-30,C006,Ananya Rao,Hyderabad,Telangana,P011,Water Bottle,Lifestyle,Lifestyle,499,210,3,0.2,299.4,1197.6,630,S004,Hyderabad Hub,Hyderabad,South,Online,Debit Card
+OL00191,ORD10096,2025-11-04,C005,Vikram Singh,Bhopal,Madhya Pradesh,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.0,0.0,3798.0,2100,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00192,ORD10096,2025-04-25,C014,Pooja Deshmukh,Amravati,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.05,9750.0,185250.0,154500,S003,Indore Square,Indore,Central,Online,Debit Card
+OL00193,ORD10097,2025-10-21,C004,Sneha Joshi,Nashik,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,5,0.15,6375.0,36125.0,29500,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00194,ORD10097,2025-01-14,C010,Meera Nair,Bengaluru,Karnataka,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.05,24.95,474.05,210,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00195,ORD10098,2025-06-23,C006,Ananya Rao,Hyderabad,Telangana,P001,Laptop 14-inch,Computers,Electronics,52000,41000,3,0.15,23400.0,132600.0,123000,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00196,ORD10098,2025-02-05,C003,Rahul Verma,Indore,Madhya Pradesh,P012,Backpack,Bags,Lifestyle,1599,850,1,0.15,239.85,1359.15,850,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00197,ORD10099,2025-08-03,C008,Isha Kulkarni,Aurangabad,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00198,ORD10099,2025-11-02,C002,Priya Patel,Pune,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.15,7800.0,44200.0,41000,S002,Pune Mall,Pune,West,Online,UPI
+OL00199,ORD10100,2025-05-20,C008,Isha Kulkarni,Aurangabad,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.1,99.8,898.2,420,S004,Hyderabad Hub,Hyderabad,South,In-Store,Debit Card
+OL00200,ORD10100,2025-04-21,C013,Dev Malhotra,Jaipur,Rajasthan,P009,Notebook Pack,Stationery,Office,299,130,1,0.0,0.0,299.0,130,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00201,ORD10101,2025-09-07,C009,Rohan Das,Kolkata,West Bengal,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S003,Indore Square,Indore,Central,Phone,UPI
+OL00202,ORD10101,2025-01-04,C004,Sneha Joshi,Nashik,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.05,1725.0,32775.0,26100,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00203,ORD10102,2025-03-03,C001,Aarav Sharma,Nagpur,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.1,720.0,6480.0,4800,S004,Hyderabad Hub,Hyderabad,South,Phone,Credit Card
+OL00204,ORD10102,2025-09-14,C009,Rohan Das,Kolkata,West Bengal,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.2,99.8,399.2,210,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00205,ORD10103,2025-01-10,C008,Isha Kulkarni,Aurangabad,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00206,ORD10103,2025-05-29,C002,Priya Patel,Pune,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,4,0.0,0.0,34000.0,23600,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00207,ORD10104,2025-12-20,C015,Aditya Iyer,Chennai,Tamil Nadu,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00208,ORD10104,2025-10-29,C007,Karan Mehta,Mumbai,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.05,14.95,284.05,130,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00209,ORD10105,2025-04-24,C006,Ananya Rao,Hyderabad,Telangana,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.0,0.0,1598.0,780,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00210,ORD10105,2025-04-10,C015,Aditya Iyer,Chennai,Tamil Nadu,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.2,759.6,3038.4,2100,S003,Indore Square,Indore,Central,Online,Credit Card
+OL00211,ORD10106,2025-02-22,C003,Rahul Verma,Indore,Madhya Pradesh,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S002,Pune Mall,Pune,West,Phone,UPI
+OL00212,ORD10106,2025-04-01,C013,Dev Malhotra,Jaipur,Rajasthan,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.15,149.7,848.3,420,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00213,ORD10107,2025-12-15,C015,Aditya Iyer,Chennai,Tamil Nadu,P010,Printer,Printers,Electronics,9800,7600,1,0.2,1960.0,7840.0,7600,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00214,ORD10107,2025-08-14,C002,Priya Patel,Pune,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.05,720.0,13680.0,9600,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00215,ORD10108,2025-06-30,C009,Rohan Das,Kolkata,West Bengal,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S003,Indore Square,Indore,Central,Online,Debit Card
+OL00216,ORD10108,2025-05-27,C002,Priya Patel,Pune,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.15,149.7,848.3,420,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00217,ORD10109,2025-10-25,C009,Rohan Das,Kolkata,West Bengal,P012,Backpack,Bags,Lifestyle,1599,850,1,0.15,239.85,1359.15,850,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00218,ORD10109,2025-06-14,C010,Meera Nair,Bengaluru,Karnataka,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00219,ORD10110,2025-06-25,C012,Kavya Shah,Ahmedabad,Gujarat,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00220,ORD10110,2025-08-13,C009,Rohan Das,Kolkata,West Bengal,P009,Notebook Pack,Stationery,Office,299,130,1,0.05,14.95,284.05,130,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00221,ORD10111,2025-07-29,C013,Dev Malhotra,Jaipur,Rajasthan,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00222,ORD10111,2025-02-03,C006,Ananya Rao,Hyderabad,Telangana,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.05,6500.0,123500.0,103000,S005,Delhi Market,Delhi,North,In-Store,Cash
+OL00223,ORD10112,2025-03-18,C006,Ananya Rao,Hyderabad,Telangana,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.05,6500.0,123500.0,103000,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00224,ORD10112,2025-03-08,C010,Meera Nair,Bengaluru,Karnataka,P012,Backpack,Bags,Lifestyle,1599,850,1,0.1,159.9,1439.1,850,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00225,ORD10113,2025-03-07,C011,Arjun Gupta,Delhi,Delhi,P012,Backpack,Bags,Lifestyle,1599,850,1,0.2,319.8,1279.2,850,S005,Delhi Market,Delhi,North,In-Store,Cash
+OL00226,ORD10113,2025-07-05,C001,Aarav Sharma,Nagpur,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00227,ORD10114,2025-04-09,C004,Sneha Joshi,Nashik,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.0,0.0,799.0,390,S002,Pune Mall,Pune,West,Phone,Cash
+OL00228,ORD10114,2025-09-27,C001,Aarav Sharma,Nagpur,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,3,0.15,224.55,1272.45,630,S003,Indore Square,Indore,Central,Online,Cash
+OL00229,ORD10115,2025-07-12,C003,Rahul Verma,Indore,Madhya Pradesh,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.15,359.55,2037.45,1170,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00230,ORD10115,2025-01-23,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,4,0.15,1139.4,6456.6,4200,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00231,ORD10116,2025-04-30,C009,Rohan Das,Kolkata,West Bengal,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,4,0.1,999.6,8996.4,5800,S003,Indore Square,Indore,Central,Online,Debit Card
+OL00232,ORD10116,2025-12-14,C010,Meera Nair,Bengaluru,Karnataka,P008,Study Desk,Furniture,Office,7200,4800,3,0.1,2160.0,19440.0,14400,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00233,ORD10117,2025-08-03,C003,Rahul Verma,Indore,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00234,ORD10117,2025-07-10,C009,Rohan Das,Kolkata,West Bengal,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.05,9750.0,185250.0,154500,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00235,ORD10118,2025-05-20,C008,Isha Kulkarni,Aurangabad,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,3,0.0,0.0,897.0,390,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00236,ORD10118,2025-06-28,C015,Aditya Iyer,Chennai,Tamil Nadu,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.15,7800.0,44200.0,41000,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00237,ORD10119,2025-07-17,C002,Priya Patel,Pune,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00238,ORD10119,2025-03-16,C003,Rahul Verma,Indore,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,4,0.1,20800.0,187200.0,164000,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00239,ORD10120,2025-12-28,C008,Isha Kulkarni,Aurangabad,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00240,ORD10120,2025-04-21,C014,Pooja Deshmukh,Amravati,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.15,479.4,2716.6,1560,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00241,ORD10121,2025-02-26,C013,Dev Malhotra,Jaipur,Rajasthan,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00242,ORD10121,2025-11-24,C013,Dev Malhotra,Jaipur,Rajasthan,P010,Printer,Printers,Electronics,9800,7600,1,0.1,980.0,8820.0,7600,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00243,ORD10122,2025-01-09,C011,Arjun Gupta,Delhi,Delhi,P009,Notebook Pack,Stationery,Office,299,130,1,0.0,0.0,299.0,130,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00244,ORD10122,2025-01-01,C010,Meera Nair,Bengaluru,Karnataka,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.0,0.0,3798.0,2100,S002,Pune Mall,Pune,West,Phone,UPI
+OL00245,ORD10123,2025-09-26,C006,Ananya Rao,Hyderabad,Telangana,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S005,Delhi Market,Delhi,North,Phone,UPI
+OL00246,ORD10123,2025-07-19,C014,Pooja Deshmukh,Amravati,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.05,720.0,13680.0,9600,S001,Nagpur Central,Nagpur,West,In-Store,UPI
+OL00247,ORD10124,2025-07-02,C013,Dev Malhotra,Jaipur,Rajasthan,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.2,13000.0,52000.0,51500,S003,Indore Square,Indore,Central,Phone,UPI
+OL00248,ORD10124,2025-10-25,C012,Kavya Shah,Ahmedabad,Gujarat,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.15,284.85,1614.15,1050,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00249,ORD10125,2025-12-17,C008,Isha Kulkarni,Aurangabad,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.0,0.0,3198.0,1700,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00250,ORD10125,2025-01-19,C005,Vikram Singh,Bhopal,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.0,0.0,7497.0,4350,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00251,ORD10126,2025-09-21,C007,Karan Mehta,Mumbai,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.2,59.8,239.2,130,S004,Hyderabad Hub,Hyderabad,South,Online,Debit Card
+OL00252,ORD10126,2025-07-02,C014,Pooja Deshmukh,Amravati,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.05,2600.0,49400.0,41000,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00253,ORD10127,2025-08-14,C015,Aditya Iyer,Chennai,Tamil Nadu,P007,Office Chair,Furniture,Office,8500,5900,5,0.1,4250.0,38250.0,29500,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00254,ORD10127,2025-07-08,C015,Aditya Iyer,Chennai,Tamil Nadu,P009,Notebook Pack,Stationery,Office,299,130,3,0.2,179.4,717.6,390,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00255,ORD10128,2025-08-09,C010,Meera Nair,Bengaluru,Karnataka,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.0,0.0,799.0,390,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00256,ORD10128,2025-12-05,C005,Vikram Singh,Bhopal,Madhya Pradesh,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.1,2300.0,20700.0,17400,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00257,ORD10129,2025-06-29,C008,Isha Kulkarni,Aurangabad,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.1,10400.0,93600.0,82000,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00258,ORD10129,2025-02-08,C011,Arjun Gupta,Delhi,Delhi,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.2,99.8,399.2,210,S004,Hyderabad Hub,Hyderabad,South,Phone,Credit Card
+OL00259,ORD10130,2025-01-16,C003,Rahul Verma,Indore,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S004,Hyderabad Hub,Hyderabad,South,Online,Debit Card
+OL00260,ORD10130,2025-07-05,C007,Karan Mehta,Mumbai,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,2,0.2,3920.0,15680.0,15200,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00261,ORD10131,2025-07-10,C008,Isha Kulkarni,Aurangabad,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.05,3250.0,61750.0,51500,S005,Delhi Market,Delhi,North,In-Store,Debit Card
+OL00262,ORD10131,2025-11-29,C005,Vikram Singh,Bhopal,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00263,ORD10132,2025-07-18,C015,Aditya Iyer,Chennai,Tamil Nadu,P009,Notebook Pack,Stationery,Office,299,130,1,0.05,14.95,284.05,130,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00264,ORD10132,2025-04-20,C010,Meera Nair,Bengaluru,Karnataka,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00265,ORD10133,2025-03-30,C015,Aditya Iyer,Chennai,Tamil Nadu,P012,Backpack,Bags,Lifestyle,1599,850,5,0.2,1599.0,6396.0,4250,S004,Hyderabad Hub,Hyderabad,South,In-Store,Debit Card
+OL00266,ORD10133,2025-12-30,C002,Priya Patel,Pune,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.05,14.95,284.05,130,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00267,ORD10134,2025-07-05,C009,Rohan Das,Kolkata,West Bengal,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,5,0.0,0.0,12495.0,7250,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00268,ORD10134,2025-01-14,C006,Ananya Rao,Hyderabad,Telangana,P009,Notebook Pack,Stationery,Office,299,130,1,0.15,44.85,254.15,130,S005,Delhi Market,Delhi,North,Online,Cash
+OL00269,ORD10135,2025-02-14,C002,Priya Patel,Pune,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,5,0.2,11500.0,46000.0,43500,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00270,ORD10135,2025-07-30,C013,Dev Malhotra,Jaipur,Rajasthan,P007,Office Chair,Furniture,Office,8500,5900,1,0.05,425.0,8075.0,5900,S005,Delhi Market,Delhi,North,Phone,UPI
+OL00271,ORD10136,2025-08-19,C008,Isha Kulkarni,Aurangabad,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00272,ORD10136,2025-04-04,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.0,0.0,1598.0,780,S004,Hyderabad Hub,Hyderabad,South,Online,Cash
+OL00273,ORD10137,2025-03-20,C005,Vikram Singh,Bhopal,Madhya Pradesh,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.2,159.8,639.2,390,S002,Pune Mall,Pune,West,Online,Debit Card
+OL00274,ORD10137,2025-09-23,C015,Aditya Iyer,Chennai,Tamil Nadu,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.2,2300.0,9200.0,8700,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00275,ORD10138,2025-03-06,C011,Arjun Gupta,Delhi,Delhi,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.15,3450.0,19550.0,17400,S005,Delhi Market,Delhi,North,Phone,Credit Card
+OL00276,ORD10138,2025-10-31,C010,Meera Nair,Bengaluru,Karnataka,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.2,319.6,1278.4,780,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00277,ORD10139,2025-10-16,C001,Aarav Sharma,Nagpur,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.2,10400.0,41600.0,41000,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00278,ORD10139,2025-11-30,C004,Sneha Joshi,Nashik,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,2,0.0,0.0,19600.0,15200,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00279,ORD10140,2025-05-29,C011,Arjun Gupta,Delhi,Delhi,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.2,2300.0,9200.0,8700,S004,Hyderabad Hub,Hyderabad,South,In-Store,Debit Card
+OL00280,ORD10140,2025-08-21,C002,Priya Patel,Pune,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.1,159.9,1439.1,850,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00281,ORD10141,2025-04-15,C006,Ananya Rao,Hyderabad,Telangana,P010,Printer,Printers,Electronics,9800,7600,1,0.2,1960.0,7840.0,7600,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00282,ORD10141,2025-07-24,C003,Rahul Verma,Indore,Madhya Pradesh,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.05,189.9,3608.1,2100,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00283,ORD10142,2025-03-04,C005,Vikram Singh,Bhopal,Madhya Pradesh,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00284,ORD10142,2025-11-12,C007,Karan Mehta,Mumbai,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.15,1124.55,6372.45,4350,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00285,ORD10143,2025-04-08,C013,Dev Malhotra,Jaipur,Rajasthan,P003,Wireless Mouse,Accessories,Electronics,799,390,5,0.1,399.5,3595.5,1950,S004,Hyderabad Hub,Hyderabad,South,In-Store,Debit Card
+OL00286,ORD10143,2025-09-12,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S004,Hyderabad Hub,Hyderabad,South,Online,Cash
+OL00287,ORD10144,2025-06-30,C001,Aarav Sharma,Nagpur,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.2,20800.0,83200.0,82000,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00288,ORD10144,2025-05-27,C009,Rohan Das,Kolkata,West Bengal,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.05,2600.0,49400.0,41000,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00289,ORD10145,2025-07-26,C006,Ananya Rao,Hyderabad,Telangana,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.15,7800.0,44200.0,41000,S004,Hyderabad Hub,Hyderabad,South,Online,Debit Card
+OL00290,ORD10145,2025-10-11,C005,Vikram Singh,Bhopal,Madhya Pradesh,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00291,ORD10146,2025-12-15,C010,Meera Nair,Bengaluru,Karnataka,P002,Laptop 15-inch,Computers,Electronics,65000,51500,5,0.1,32500.0,292500.0,257500,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00292,ORD10146,2025-10-13,C006,Ananya Rao,Hyderabad,Telangana,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.1,159.8,1438.2,780,S002,Pune Mall,Pune,West,Phone,UPI
+OL00293,ORD10147,2025-01-24,C001,Aarav Sharma,Nagpur,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.15,359.55,2037.45,1170,S003,Indore Square,Indore,Central,In-Store,Credit Card
+OL00294,ORD10147,2025-11-07,C015,Aditya Iyer,Chennai,Tamil Nadu,P009,Notebook Pack,Stationery,Office,299,130,1,0.15,44.85,254.15,130,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00295,ORD10148,2025-07-21,C010,Meera Nair,Bengaluru,Karnataka,P012,Backpack,Bags,Lifestyle,1599,850,2,0.15,479.7,2718.3,1700,S003,Indore Square,Indore,Central,Phone,Cash
+OL00296,ORD10148,2025-09-08,C012,Kavya Shah,Ahmedabad,Gujarat,P010,Printer,Printers,Electronics,9800,7600,2,0.0,0.0,19600.0,15200,S003,Indore Square,Indore,Central,In-Store,Debit Card
+OL00297,ORD10149,2025-12-11,C002,Priya Patel,Pune,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.2,1700.0,6800.0,5900,S005,Delhi Market,Delhi,North,Phone,UPI
+OL00298,ORD10149,2025-11-02,C008,Isha Kulkarni,Aurangabad,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.2,4600.0,18400.0,17400,S005,Delhi Market,Delhi,North,Online,Cash
+OL00299,ORD10150,2025-09-03,C003,Rahul Verma,Indore,Madhya Pradesh,P009,Notebook Pack,Stationery,Office,299,130,3,0.1,89.7,807.3,390,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00300,ORD10150,2025-01-17,C010,Meera Nair,Bengaluru,Karnataka,P012,Backpack,Bags,Lifestyle,1599,850,1,0.1,159.9,1439.1,850,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00301,ORD10151,2025-03-19,C007,Karan Mehta,Mumbai,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.15,239.85,1359.15,850,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00302,ORD10151,2025-12-28,C003,Rahul Verma,Indore,Madhya Pradesh,P009,Notebook Pack,Stationery,Office,299,130,2,0.2,119.6,478.4,260,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00303,ORD10152,2025-07-12,C006,Ananya Rao,Hyderabad,Telangana,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.05,159.8,3036.2,1560,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00304,ORD10152,2025-12-13,C013,Dev Malhotra,Jaipur,Rajasthan,P012,Backpack,Bags,Lifestyle,1599,850,2,0.0,0.0,3198.0,1700,S003,Indore Square,Indore,Central,Online,Debit Card
+OL00305,ORD10153,2025-10-13,C005,Vikram Singh,Bhopal,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.2,1499.4,5997.6,4350,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00306,ORD10153,2025-06-12,C008,Isha Kulkarni,Aurangabad,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,4,0.2,1519.2,6076.8,4200,S005,Delhi Market,Delhi,North,In-Store,Debit Card
+OL00307,ORD10154,2025-03-04,C010,Meera Nair,Bengaluru,Karnataka,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00308,ORD10154,2025-05-29,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.1,1150.0,10350.0,8700,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00309,ORD10155,2025-09-03,C004,Sneha Joshi,Nashik,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.15,374.85,2124.15,1450,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00310,ORD10155,2025-03-12,C002,Priya Patel,Pune,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00311,ORD10156,2025-04-26,C011,Arjun Gupta,Delhi,Delhi,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00312,ORD10156,2025-02-21,C011,Arjun Gupta,Delhi,Delhi,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.0,0.0,3196.0,1560,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00313,ORD10157,2025-09-02,C011,Arjun Gupta,Delhi,Delhi,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.2,499.8,1999.2,1450,S003,Indore Square,Indore,Central,Online,UPI
+OL00314,ORD10157,2025-11-30,C010,Meera Nair,Bengaluru,Karnataka,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.0,0.0,4998.0,2900,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00315,ORD10158,2025-04-01,C015,Aditya Iyer,Chennai,Tamil Nadu,P001,Laptop 14-inch,Computers,Electronics,52000,41000,3,0.0,0.0,156000.0,123000,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00316,ORD10158,2025-01-20,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.05,1150.0,21850.0,17400,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00317,ORD10159,2025-11-25,C009,Rohan Das,Kolkata,West Bengal,P009,Notebook Pack,Stationery,Office,299,130,3,0.0,0.0,897.0,390,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00318,ORD10159,2025-05-20,C004,Sneha Joshi,Nashik,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.1,6500.0,58500.0,51500,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00319,ORD10160,2025-04-06,C001,Aarav Sharma,Nagpur,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,3,0.15,719.55,4077.45,2550,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00320,ORD10160,2025-03-31,C010,Meera Nair,Bengaluru,Karnataka,P011,Water Bottle,Lifestyle,Lifestyle,499,210,3,0.15,224.55,1272.45,630,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00321,ORD10161,2025-07-25,C011,Arjun Gupta,Delhi,Delhi,P002,Laptop 15-inch,Computers,Electronics,65000,51500,5,0.1,32500.0,292500.0,257500,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00322,ORD10161,2025-01-04,C005,Vikram Singh,Bhopal,Madhya Pradesh,P007,Office Chair,Furniture,Office,8500,5900,1,0.05,425.0,8075.0,5900,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00323,ORD10162,2025-10-26,C012,Kavya Shah,Ahmedabad,Gujarat,P010,Printer,Printers,Electronics,9800,7600,1,0.05,490.0,9310.0,7600,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00324,ORD10162,2025-02-01,C011,Arjun Gupta,Delhi,Delhi,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.1,6500.0,58500.0,51500,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00325,ORD10163,2025-12-27,C013,Dev Malhotra,Jaipur,Rajasthan,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.05,1150.0,21850.0,17400,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00326,ORD10163,2025-04-24,C004,Sneha Joshi,Nashik,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.2,159.8,639.2,390,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00327,ORD10164,2025-08-01,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,3,0.2,179.4,717.6,390,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00328,ORD10164,2025-12-15,C013,Dev Malhotra,Jaipur,Rajasthan,P010,Printer,Printers,Electronics,9800,7600,2,0.15,2940.0,16660.0,15200,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00329,ORD10165,2025-02-09,C015,Aditya Iyer,Chennai,Tamil Nadu,P010,Printer,Printers,Electronics,9800,7600,1,0.15,1470.0,8330.0,7600,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00330,ORD10165,2025-10-21,C009,Rohan Das,Kolkata,West Bengal,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.15,119.85,679.15,390,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00331,ORD10166,2025-12-15,C004,Sneha Joshi,Nashik,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.15,479.7,2718.3,1700,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00332,ORD10166,2025-08-21,C003,Rahul Verma,Indore,Madhya Pradesh,P009,Notebook Pack,Stationery,Office,299,130,2,0.0,0.0,598.0,260,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00333,ORD10167,2025-12-11,C013,Dev Malhotra,Jaipur,Rajasthan,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00334,ORD10167,2025-10-24,C002,Priya Patel,Pune,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00335,ORD10168,2025-02-05,C015,Aditya Iyer,Chennai,Tamil Nadu,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00336,ORD10168,2025-07-11,C015,Aditya Iyer,Chennai,Tamil Nadu,P007,Office Chair,Furniture,Office,8500,5900,3,0.1,2550.0,22950.0,17700,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00337,ORD10169,2025-12-16,C011,Arjun Gupta,Delhi,Delhi,P009,Notebook Pack,Stationery,Office,299,130,2,0.05,29.9,568.1,260,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00338,ORD10169,2025-10-03,C007,Karan Mehta,Mumbai,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,2,0.0,0.0,598.0,260,S002,Pune Mall,Pune,West,Online,UPI
+OL00339,ORD10170,2025-06-02,C008,Isha Kulkarni,Aurangabad,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00340,ORD10170,2025-08-24,C006,Ananya Rao,Hyderabad,Telangana,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.2,159.8,639.2,390,S003,Indore Square,Indore,Central,Online,UPI
+OL00341,ORD10171,2025-12-05,C007,Karan Mehta,Mumbai,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00342,ORD10171,2025-01-18,C008,Isha Kulkarni,Aurangabad,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00343,ORD10172,2025-04-30,C009,Rohan Das,Kolkata,West Bengal,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00344,ORD10172,2025-06-13,C010,Meera Nair,Bengaluru,Karnataka,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S003,Indore Square,Indore,Central,Phone,Cash
+OL00345,ORD10173,2025-04-24,C007,Karan Mehta,Mumbai,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.15,1725.0,9775.0,8700,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00346,ORD10173,2025-11-17,C011,Arjun Gupta,Delhi,Delhi,P007,Office Chair,Furniture,Office,8500,5900,2,0.05,850.0,16150.0,11800,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00347,ORD10174,2025-09-26,C006,Ananya Rao,Hyderabad,Telangana,P012,Backpack,Bags,Lifestyle,1599,850,1,0.05,79.95,1519.05,850,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00348,ORD10174,2025-10-03,C008,Isha Kulkarni,Aurangabad,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.2,499.8,1999.2,1450,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00349,ORD10175,2025-01-30,C009,Rohan Das,Kolkata,West Bengal,P007,Office Chair,Furniture,Office,8500,5900,2,0.0,0.0,17000.0,11800,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00350,ORD10175,2025-05-11,C004,Sneha Joshi,Nashik,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,4,0.05,379.8,7216.2,4200,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00351,ORD10176,2025-04-08,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.15,3450.0,19550.0,17400,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00352,ORD10176,2025-04-07,C013,Dev Malhotra,Jaipur,Rajasthan,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S005,Delhi Market,Delhi,North,In-Store,Debit Card
+OL00353,ORD10177,2025-01-08,C004,Sneha Joshi,Nashik,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.1,499.8,4498.2,2900,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00354,ORD10177,2025-12-27,C004,Sneha Joshi,Nashik,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,2,0.05,850.0,16150.0,11800,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00355,ORD10178,2025-10-01,C011,Arjun Gupta,Delhi,Delhi,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.15,284.85,1614.15,1050,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00356,ORD10178,2025-02-20,C013,Dev Malhotra,Jaipur,Rajasthan,P012,Backpack,Bags,Lifestyle,1599,850,3,0.05,239.85,4557.15,2550,S004,Hyderabad Hub,Hyderabad,South,Online,Debit Card
+OL00357,ORD10179,2025-06-10,C007,Karan Mehta,Mumbai,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,3,0.2,31200.0,124800.0,123000,S005,Delhi Market,Delhi,North,Online,UPI
+OL00358,ORD10179,2025-05-14,C009,Rohan Das,Kolkata,West Bengal,P010,Printer,Printers,Electronics,9800,7600,2,0.05,980.0,18620.0,15200,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00359,ORD10180,2025-06-18,C004,Sneha Joshi,Nashik,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,3,0.1,2550.0,22950.0,17700,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00360,ORD10180,2025-05-12,C013,Dev Malhotra,Jaipur,Rajasthan,P008,Study Desk,Furniture,Office,7200,4800,2,0.2,2880.0,11520.0,9600,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00361,ORD10181,2025-03-13,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,1,0.15,44.85,254.15,130,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00362,ORD10181,2025-09-26,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.1,19500.0,175500.0,154500,S001,Nagpur Central,Nagpur,West,Online,Credit Card
+OL00363,ORD10182,2025-02-04,C012,Kavya Shah,Ahmedabad,Gujarat,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.1,79.9,719.1,390,S001,Nagpur Central,Nagpur,West,In-Store,UPI
+OL00364,ORD10182,2025-11-13,C011,Arjun Gupta,Delhi,Delhi,P011,Water Bottle,Lifestyle,Lifestyle,499,210,4,0.2,399.2,1596.8,840,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00365,ORD10183,2025-01-04,C009,Rohan Das,Kolkata,West Bengal,P009,Notebook Pack,Stationery,Office,299,130,1,0.15,44.85,254.15,130,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00366,ORD10183,2025-10-02,C005,Vikram Singh,Bhopal,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,3,0.2,31200.0,124800.0,123000,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00367,ORD10184,2025-02-24,C015,Aditya Iyer,Chennai,Tamil Nadu,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.0,0.0,65000.0,51500,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00368,ORD10184,2025-05-10,C014,Pooja Deshmukh,Amravati,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,3,0.0,0.0,5697.0,3150,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00369,ORD10185,2025-08-24,C010,Meera Nair,Bengaluru,Karnataka,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.0,0.0,2499.0,1450,S002,Pune Mall,Pune,West,Phone,UPI
+OL00370,ORD10185,2025-02-17,C007,Karan Mehta,Mumbai,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,2,0.0,0.0,17000.0,11800,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00371,ORD10186,2025-12-26,C003,Rahul Verma,Indore,Madhya Pradesh,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.2,39000.0,156000.0,154500,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00372,ORD10186,2025-02-18,C015,Aditya Iyer,Chennai,Tamil Nadu,P009,Notebook Pack,Stationery,Office,299,130,1,0.2,59.8,239.2,130,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00373,ORD10187,2025-05-19,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.15,29250.0,165750.0,154500,S003,Indore Square,Indore,Central,Phone,UPI
+OL00374,ORD10187,2025-04-02,C015,Aditya Iyer,Chennai,Tamil Nadu,P006,USB-C Hub,Accessories,Electronics,1899,1050,4,0.15,1139.4,6456.6,4200,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00375,ORD10188,2025-02-09,C005,Vikram Singh,Bhopal,Madhya Pradesh,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.1,79.9,719.1,390,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00376,ORD10188,2025-06-19,C007,Karan Mehta,Mumbai,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,3,0.2,959.4,3837.6,2550,S002,Pune Mall,Pune,West,Phone,UPI
+OL00377,ORD10189,2025-09-14,C012,Kavya Shah,Ahmedabad,Gujarat,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00378,ORD10189,2025-11-06,C013,Dev Malhotra,Jaipur,Rajasthan,P010,Printer,Printers,Electronics,9800,7600,1,0.05,490.0,9310.0,7600,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00379,ORD10190,2025-08-19,C008,Isha Kulkarni,Aurangabad,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.1,499.8,4498.2,2900,S003,Indore Square,Indore,Central,In-Store,Credit Card
+OL00380,ORD10190,2025-12-15,C010,Meera Nair,Bengaluru,Karnataka,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00381,ORD10191,2025-02-07,C002,Priya Patel,Pune,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.2,2300.0,9200.0,8700,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00382,ORD10191,2025-06-12,C006,Ananya Rao,Hyderabad,Telangana,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.05,3250.0,61750.0,51500,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00383,ORD10192,2025-05-19,C002,Priya Patel,Pune,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.1,79.9,719.1,390,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00384,ORD10192,2025-09-20,C007,Karan Mehta,Mumbai,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.15,9750.0,55250.0,51500,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00385,ORD10193,2025-11-03,C013,Dev Malhotra,Jaipur,Rajasthan,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.1,189.9,1709.1,1050,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00386,ORD10193,2025-10-14,C015,Aditya Iyer,Chennai,Tamil Nadu,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.2,999.6,3998.4,2900,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00387,ORD10194,2025-03-13,C005,Vikram Singh,Bhopal,Madhya Pradesh,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00388,ORD10194,2025-05-22,C007,Karan Mehta,Mumbai,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.05,1725.0,32775.0,26100,S004,Hyderabad Hub,Hyderabad,South,In-Store,Credit Card
+OL00389,ORD10195,2025-11-17,C008,Isha Kulkarni,Aurangabad,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00390,ORD10195,2025-01-04,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.05,94.95,1804.05,1050,S005,Delhi Market,Delhi,North,In-Store,Debit Card
+OL00391,ORD10196,2025-08-09,C014,Pooja Deshmukh,Amravati,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.05,24.95,474.05,210,S005,Delhi Market,Delhi,North,Phone,Credit Card
+OL00392,ORD10196,2025-09-03,C006,Ananya Rao,Hyderabad,Telangana,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.05,159.8,3036.2,1560,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00393,ORD10197,2025-10-22,C013,Dev Malhotra,Jaipur,Rajasthan,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.1,249.9,2249.1,1450,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00394,ORD10197,2025-10-16,C004,Sneha Joshi,Nashik,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.15,1470.0,8330.0,7600,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00395,ORD10198,2025-12-29,C004,Sneha Joshi,Nashik,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,3,0.0,0.0,21600.0,14400,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00396,ORD10198,2025-03-13,C011,Arjun Gupta,Delhi,Delhi,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00397,ORD10199,2025-07-13,C002,Priya Patel,Pune,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.1,1440.0,12960.0,9600,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00398,ORD10199,2025-12-21,C007,Karan Mehta,Mumbai,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,3,0.05,44.85,852.15,390,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00399,ORD10200,2025-11-01,C011,Arjun Gupta,Delhi,Delhi,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.2,39000.0,156000.0,154500,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00400,ORD10200,2025-03-27,C011,Arjun Gupta,Delhi,Delhi,P010,Printer,Printers,Electronics,9800,7600,2,0.2,3920.0,15680.0,15200,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00401,ORD10201,2025-06-19,C013,Dev Malhotra,Jaipur,Rajasthan,P007,Office Chair,Furniture,Office,8500,5900,1,0.05,425.0,8075.0,5900,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00402,ORD10201,2025-09-23,C009,Rohan Das,Kolkata,West Bengal,P010,Printer,Printers,Electronics,9800,7600,1,0.05,490.0,9310.0,7600,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00403,ORD10202,2025-12-14,C010,Meera Nair,Bengaluru,Karnataka,P012,Backpack,Bags,Lifestyle,1599,850,1,0.0,0.0,1599.0,850,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00404,ORD10202,2025-06-01,C007,Karan Mehta,Mumbai,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.2,39000.0,156000.0,154500,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00405,ORD10203,2025-06-09,C006,Ananya Rao,Hyderabad,Telangana,P008,Study Desk,Furniture,Office,7200,4800,2,0.05,720.0,13680.0,9600,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00406,ORD10203,2025-08-13,C012,Kavya Shah,Ahmedabad,Gujarat,P012,Backpack,Bags,Lifestyle,1599,850,1,0.05,79.95,1519.05,850,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00407,ORD10204,2025-01-12,C014,Pooja Deshmukh,Amravati,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.0,0.0,3798.0,2100,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00408,ORD10204,2025-09-22,C003,Rahul Verma,Indore,Madhya Pradesh,P009,Notebook Pack,Stationery,Office,299,130,1,0.1,29.9,269.1,130,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00409,ORD10205,2025-07-27,C011,Arjun Gupta,Delhi,Delhi,P003,Wireless Mouse,Accessories,Electronics,799,390,2,0.1,159.8,1438.2,780,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00410,ORD10205,2025-11-11,C015,Aditya Iyer,Chennai,Tamil Nadu,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.1,499.8,4498.2,2900,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00411,ORD10206,2025-04-16,C005,Vikram Singh,Bhopal,Madhya Pradesh,P012,Backpack,Bags,Lifestyle,1599,850,2,0.15,479.7,2718.3,1700,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00412,ORD10206,2025-06-16,C004,Sneha Joshi,Nashik,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.1,720.0,6480.0,4800,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00413,ORD10207,2025-11-02,C007,Karan Mehta,Mumbai,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,2,0.05,980.0,18620.0,15200,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00414,ORD10207,2025-11-13,C003,Rahul Verma,Indore,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,4,0.15,299.4,1696.6,840,S003,Indore Square,Indore,Central,Online,Credit Card
+OL00415,ORD10208,2025-06-10,C002,Priya Patel,Pune,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00416,ORD10208,2025-09-19,C007,Karan Mehta,Mumbai,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.1,850.0,7650.0,5900,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00417,ORD10209,2025-09-07,C011,Arjun Gupta,Delhi,Delhi,P009,Notebook Pack,Stationery,Office,299,130,2,0.1,59.8,538.2,260,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00418,ORD10209,2025-04-06,C006,Ananya Rao,Hyderabad,Telangana,P008,Study Desk,Furniture,Office,7200,4800,1,0.05,360.0,6840.0,4800,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00419,ORD10210,2025-03-11,C004,Sneha Joshi,Nashik,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,2,0.1,1700.0,15300.0,11800,S005,Delhi Market,Delhi,North,In-Store,Net Banking
+OL00420,ORD10210,2025-08-01,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,1,0.15,1080.0,6120.0,4800,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00421,ORD10211,2025-05-30,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00422,ORD10211,2025-09-11,C009,Rohan Das,Kolkata,West Bengal,P009,Notebook Pack,Stationery,Office,299,130,2,0.05,29.9,568.1,260,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00423,ORD10212,2025-10-05,C014,Pooja Deshmukh,Amravati,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.1,10400.0,93600.0,82000,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00424,ORD10212,2025-06-02,C014,Pooja Deshmukh,Amravati,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00425,ORD10213,2025-05-02,C004,Sneha Joshi,Nashik,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.2,639.6,2558.4,1700,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00426,ORD10213,2025-03-26,C010,Meera Nair,Bengaluru,Karnataka,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.0,0.0,2397.0,1170,S002,Pune Mall,Pune,West,Phone,Debit Card
+OL00427,ORD10214,2025-09-30,C005,Vikram Singh,Bhopal,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,1,0.2,1960.0,7840.0,7600,S005,Delhi Market,Delhi,North,In-Store,Debit Card
+OL00428,ORD10214,2025-10-21,C005,Vikram Singh,Bhopal,Madhya Pradesh,P009,Notebook Pack,Stationery,Office,299,130,1,0.1,29.9,269.1,130,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00429,ORD10215,2025-12-02,C003,Rahul Verma,Indore,Madhya Pradesh,P012,Backpack,Bags,Lifestyle,1599,850,1,0.2,319.8,1279.2,850,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00430,ORD10215,2025-12-13,C007,Karan Mehta,Mumbai,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.05,720.0,13680.0,9600,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00431,ORD10216,2025-07-12,C008,Isha Kulkarni,Aurangabad,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.2,13000.0,52000.0,51500,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00432,ORD10216,2025-08-21,C008,Isha Kulkarni,Aurangabad,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S005,Delhi Market,Delhi,North,Online,Net Banking
+OL00433,ORD10217,2025-11-22,C011,Arjun Gupta,Delhi,Delhi,P012,Backpack,Bags,Lifestyle,1599,850,3,0.15,719.55,4077.45,2550,S003,Indore Square,Indore,Central,In-Store,Credit Card
+OL00434,ORD10217,2025-08-08,C014,Pooja Deshmukh,Amravati,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S004,Hyderabad Hub,Hyderabad,South,In-Store,Cash
+OL00435,ORD10218,2025-10-23,C003,Rahul Verma,Indore,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,3,0.2,5880.0,23520.0,22800,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00436,ORD10218,2025-02-20,C011,Arjun Gupta,Delhi,Delhi,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00437,ORD10219,2025-01-01,C007,Karan Mehta,Mumbai,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,3,0.05,374.85,7122.15,4350,S002,Pune Mall,Pune,West,Online,Debit Card
+OL00438,ORD10219,2025-02-17,C011,Arjun Gupta,Delhi,Delhi,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00439,ORD10220,2025-01-27,C007,Karan Mehta,Mumbai,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.0,0.0,998.0,420,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00440,ORD10220,2025-12-27,C002,Priya Patel,Pune,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.0,0.0,104000.0,82000,S002,Pune Mall,Pune,West,Phone,Credit Card
+OL00441,ORD10221,2025-09-23,C011,Arjun Gupta,Delhi,Delhi,P008,Study Desk,Furniture,Office,7200,4800,1,0.05,360.0,6840.0,4800,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00442,ORD10221,2025-12-22,C003,Rahul Verma,Indore,Madhya Pradesh,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S001,Nagpur Central,Nagpur,West,Phone,UPI
+OL00443,ORD10222,2025-02-22,C006,Ananya Rao,Hyderabad,Telangana,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00444,ORD10222,2025-02-05,C009,Rohan Das,Kolkata,West Bengal,P010,Printer,Printers,Electronics,9800,7600,2,0.0,0.0,19600.0,15200,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00445,ORD10223,2025-04-20,C011,Arjun Gupta,Delhi,Delhi,P012,Backpack,Bags,Lifestyle,1599,850,4,0.15,959.4,5436.6,3400,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00446,ORD10223,2025-04-22,C002,Priya Patel,Pune,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.15,29250.0,165750.0,154500,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00447,ORD10224,2025-06-29,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00448,ORD10224,2025-10-11,C010,Meera Nair,Bengaluru,Karnataka,P010,Printer,Printers,Electronics,9800,7600,1,0.2,1960.0,7840.0,7600,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00449,ORD10225,2025-04-16,C009,Rohan Das,Kolkata,West Bengal,P010,Printer,Printers,Electronics,9800,7600,1,0.1,980.0,8820.0,7600,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00450,ORD10225,2025-05-03,C008,Isha Kulkarni,Aurangabad,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.2,1700.0,6800.0,5900,S001,Nagpur Central,Nagpur,West,Phone,UPI
+OL00451,ORD10226,2025-09-28,C015,Aditya Iyer,Chennai,Tamil Nadu,P001,Laptop 14-inch,Computers,Electronics,52000,41000,4,0.0,0.0,208000.0,164000,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00452,ORD10226,2025-08-04,C006,Ananya Rao,Hyderabad,Telangana,P009,Notebook Pack,Stationery,Office,299,130,3,0.0,0.0,897.0,390,S002,Pune Mall,Pune,West,Online,Cash
+OL00453,ORD10227,2025-02-04,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00454,ORD10227,2025-05-27,C011,Arjun Gupta,Delhi,Delhi,P012,Backpack,Bags,Lifestyle,1599,850,3,0.1,479.7,4317.3,2550,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00455,ORD10228,2025-02-12,C011,Arjun Gupta,Delhi,Delhi,P009,Notebook Pack,Stationery,Office,299,130,2,0.05,29.9,568.1,260,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00456,ORD10228,2025-02-10,C009,Rohan Das,Kolkata,West Bengal,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.1,499.8,4498.2,2900,S002,Pune Mall,Pune,West,Phone,UPI
+OL00457,ORD10229,2025-06-08,C012,Kavya Shah,Ahmedabad,Gujarat,P007,Office Chair,Furniture,Office,8500,5900,1,0.0,0.0,8500.0,5900,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00458,ORD10229,2025-08-21,C010,Meera Nair,Bengaluru,Karnataka,P010,Printer,Printers,Electronics,9800,7600,1,0.2,1960.0,7840.0,7600,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00459,ORD10230,2025-03-03,C001,Aarav Sharma,Nagpur,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.0,0.0,3198.0,1700,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00460,ORD10230,2025-09-25,C009,Rohan Das,Kolkata,West Bengal,P012,Backpack,Bags,Lifestyle,1599,850,1,0.0,0.0,1599.0,850,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00461,ORD10231,2025-03-02,C013,Dev Malhotra,Jaipur,Rajasthan,P001,Laptop 14-inch,Computers,Electronics,52000,41000,3,0.05,7800.0,148200.0,123000,S003,Indore Square,Indore,Central,Phone,UPI
+OL00462,ORD10231,2025-05-15,C012,Kavya Shah,Ahmedabad,Gujarat,P010,Printer,Printers,Electronics,9800,7600,2,0.15,2940.0,16660.0,15200,S001,Nagpur Central,Nagpur,West,In-Store,UPI
+OL00463,ORD10232,2025-09-13,C014,Pooja Deshmukh,Amravati,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.05,490.0,9310.0,7600,S002,Pune Mall,Pune,West,Online,Cash
+OL00464,ORD10232,2025-12-12,C012,Kavya Shah,Ahmedabad,Gujarat,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S002,Pune Mall,Pune,West,Online,UPI
+OL00465,ORD10233,2025-05-06,C001,Aarav Sharma,Nagpur,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S003,Indore Square,Indore,Central,Online,UPI
+OL00466,ORD10233,2025-10-11,C013,Dev Malhotra,Jaipur,Rajasthan,P012,Backpack,Bags,Lifestyle,1599,850,1,0.0,0.0,1599.0,850,S004,Hyderabad Hub,Hyderabad,South,In-Store,Debit Card
+OL00467,ORD10234,2025-05-19,C014,Pooja Deshmukh,Amravati,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.15,9750.0,55250.0,51500,S005,Delhi Market,Delhi,North,Phone,UPI
+OL00468,ORD10234,2025-04-02,C004,Sneha Joshi,Nashik,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,4,0.0,0.0,1196.0,520,S001,Nagpur Central,Nagpur,West,In-Store,Debit Card
+OL00469,ORD10235,2025-06-09,C006,Ananya Rao,Hyderabad,Telangana,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.05,6500.0,123500.0,103000,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00470,ORD10235,2025-10-16,C013,Dev Malhotra,Jaipur,Rajasthan,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.05,575.0,10925.0,8700,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00471,ORD10236,2025-04-11,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,1,0.1,29.9,269.1,130,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00472,ORD10236,2025-10-05,C006,Ananya Rao,Hyderabad,Telangana,P011,Water Bottle,Lifestyle,Lifestyle,499,210,4,0.0,0.0,1996.0,840,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00473,ORD10237,2025-06-07,C002,Priya Patel,Pune,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,5,0.1,1249.5,11245.5,7250,S005,Delhi Market,Delhi,North,In-Store,UPI
+OL00474,ORD10237,2025-03-14,C012,Kavya Shah,Ahmedabad,Gujarat,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S001,Nagpur Central,Nagpur,West,Phone,Net Banking
+OL00475,ORD10238,2025-12-25,C015,Aditya Iyer,Chennai,Tamil Nadu,P006,USB-C Hub,Accessories,Electronics,1899,1050,5,0.0,0.0,9495.0,5250,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00476,ORD10238,2025-09-16,C003,Rahul Verma,Indore,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S004,Hyderabad Hub,Hyderabad,South,Online,Net Banking
+OL00477,ORD10239,2025-12-06,C003,Rahul Verma,Indore,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S003,Indore Square,Indore,Central,In-Store,Debit Card
+OL00478,ORD10239,2025-06-12,C008,Isha Kulkarni,Aurangabad,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S002,Pune Mall,Pune,West,Online,Cash
+OL00479,ORD10240,2025-02-25,C003,Rahul Verma,Indore,Madhya Pradesh,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.05,3250.0,61750.0,51500,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00480,ORD10240,2025-10-02,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S004,Hyderabad Hub,Hyderabad,South,Online,UPI
+OL00481,ORD10241,2025-03-22,C013,Dev Malhotra,Jaipur,Rajasthan,P011,Water Bottle,Lifestyle,Lifestyle,499,210,3,0.2,299.4,1197.6,630,S003,Indore Square,Indore,Central,Phone,UPI
+OL00482,ORD10241,2025-04-21,C014,Pooja Deshmukh,Amravati,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00483,ORD10242,2025-09-20,C001,Aarav Sharma,Nagpur,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.0,0.0,499.0,210,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00484,ORD10242,2025-08-20,C009,Rohan Das,Kolkata,West Bengal,P012,Backpack,Bags,Lifestyle,1599,850,1,0.1,159.9,1439.1,850,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00485,ORD10243,2025-03-04,C001,Aarav Sharma,Nagpur,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.1,5200.0,46800.0,41000,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00486,ORD10243,2025-10-26,C010,Meera Nair,Bengaluru,Karnataka,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S001,Nagpur Central,Nagpur,West,Online,Net Banking
+OL00487,ORD10244,2025-03-07,C002,Priya Patel,Pune,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.1,189.9,1709.1,1050,S001,Nagpur Central,Nagpur,West,Online,Credit Card
+OL00488,ORD10244,2025-10-21,C007,Karan Mehta,Mumbai,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.1,319.8,2878.2,1700,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00489,ORD10245,2025-03-30,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.1,249.9,2249.1,1450,S002,Pune Mall,Pune,West,Online,UPI
+OL00490,ORD10245,2025-11-11,C010,Meera Nair,Bengaluru,Karnataka,P010,Printer,Printers,Electronics,9800,7600,2,0.1,1960.0,17640.0,15200,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00491,ORD10246,2025-09-03,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.1,6500.0,58500.0,51500,S003,Indore Square,Indore,Central,Online,Cash
+OL00492,ORD10246,2025-05-08,C011,Arjun Gupta,Delhi,Delhi,P009,Notebook Pack,Stationery,Office,299,130,5,0.2,299.0,1196.0,650,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00493,ORD10247,2025-10-06,C013,Dev Malhotra,Jaipur,Rajasthan,P008,Study Desk,Furniture,Office,7200,4800,4,0.15,4320.0,24480.0,19200,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00494,ORD10247,2025-05-19,C003,Rahul Verma,Indore,Madhya Pradesh,P001,Laptop 14-inch,Computers,Electronics,52000,41000,2,0.0,0.0,104000.0,82000,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00495,ORD10248,2025-08-30,C009,Rohan Das,Kolkata,West Bengal,P006,USB-C Hub,Accessories,Electronics,1899,1050,5,0.0,0.0,9495.0,5250,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00496,ORD10248,2025-12-03,C004,Sneha Joshi,Nashik,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.2,6900.0,27600.0,26100,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00497,ORD10249,2025-10-22,C014,Pooja Deshmukh,Amravati,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,4,0.0,0.0,34000.0,23600,S003,Indore Square,Indore,Central,Online,Credit Card
+OL00498,ORD10249,2025-10-31,C006,Ananya Rao,Hyderabad,Telangana,P012,Backpack,Bags,Lifestyle,1599,850,4,0.0,0.0,6396.0,3400,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00499,ORD10250,2025-10-18,C010,Meera Nair,Bengaluru,Karnataka,P003,Wireless Mouse,Accessories,Electronics,799,390,4,0.1,319.6,2876.4,1560,S005,Delhi Market,Delhi,North,Phone,Debit Card
+OL00500,ORD10250,2025-03-31,C008,Isha Kulkarni,Aurangabad,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.15,7800.0,44200.0,41000,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00501,ORD10251,2025-09-27,C008,Isha Kulkarni,Aurangabad,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,4,0.0,0.0,208000.0,164000,S003,Indore Square,Indore,Central,Online,Debit Card
+OL00502,ORD10251,2025-04-01,C015,Aditya Iyer,Chennai,Tamil Nadu,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.15,284.85,1614.15,1050,S001,Nagpur Central,Nagpur,West,Phone,Credit Card
+OL00503,ORD10252,2025-02-26,C014,Pooja Deshmukh,Amravati,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,4,0.05,59.8,1136.2,520,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00504,ORD10252,2025-10-28,C002,Priya Patel,Pune,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00505,ORD10253,2025-11-24,C008,Isha Kulkarni,Aurangabad,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S003,Indore Square,Indore,Central,Phone,Cash
+OL00506,ORD10253,2025-07-02,C004,Sneha Joshi,Nashik,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,3,0.1,149.7,1347.3,630,S005,Delhi Market,Delhi,North,In-Store,Debit Card
+OL00507,ORD10254,2025-03-07,C003,Rahul Verma,Indore,Madhya Pradesh,P012,Backpack,Bags,Lifestyle,1599,850,4,0.15,959.4,5436.6,3400,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00508,ORD10254,2025-01-17,C003,Rahul Verma,Indore,Madhya Pradesh,P010,Printer,Printers,Electronics,9800,7600,4,0.15,5880.0,33320.0,30400,S003,Indore Square,Indore,Central,Online,Cash
+OL00509,ORD10255,2025-02-23,C015,Aditya Iyer,Chennai,Tamil Nadu,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S002,Pune Mall,Pune,West,Online,Debit Card
+OL00510,ORD10255,2025-06-13,C003,Rahul Verma,Indore,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,3,0.2,299.4,1197.6,630,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00511,ORD10256,2025-08-17,C001,Aarav Sharma,Nagpur,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00512,ORD10256,2025-02-25,C012,Kavya Shah,Ahmedabad,Gujarat,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.2,10400.0,41600.0,41000,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00513,ORD10257,2025-07-31,C008,Isha Kulkarni,Aurangabad,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,2,0.0,0.0,17000.0,11800,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00514,ORD10257,2025-11-30,C013,Dev Malhotra,Jaipur,Rajasthan,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.0,0.0,499.0,210,S002,Pune Mall,Pune,West,Online,Debit Card
+OL00515,ORD10258,2025-01-11,C006,Ananya Rao,Hyderabad,Telangana,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S001,Nagpur Central,Nagpur,West,In-Store,Credit Card
+OL00516,ORD10258,2025-02-08,C009,Rohan Das,Kolkata,West Bengal,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00517,ORD10259,2025-08-09,C011,Arjun Gupta,Delhi,Delhi,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.0,0.0,2397.0,1170,S005,Delhi Market,Delhi,North,Online,UPI
+OL00518,ORD10259,2025-06-19,C004,Sneha Joshi,Nashik,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.2,999.6,3998.4,2900,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00519,ORD10260,2025-05-16,C011,Arjun Gupta,Delhi,Delhi,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.0,0.0,11500.0,8700,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00520,ORD10260,2025-10-09,C014,Pooja Deshmukh,Amravati,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S002,Pune Mall,Pune,West,In-Store,UPI
+OL00521,ORD10261,2025-05-31,C014,Pooja Deshmukh,Amravati,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.0,0.0,998.0,420,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00522,ORD10261,2025-03-29,C011,Arjun Gupta,Delhi,Delhi,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S001,Nagpur Central,Nagpur,West,In-Store,Net Banking
+OL00523,ORD10262,2025-08-30,C008,Isha Kulkarni,Aurangabad,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S003,Indore Square,Indore,Central,In-Store,Credit Card
+OL00524,ORD10262,2025-07-09,C015,Aditya Iyer,Chennai,Tamil Nadu,P007,Office Chair,Furniture,Office,8500,5900,1,0.0,0.0,8500.0,5900,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00525,ORD10263,2025-08-27,C005,Vikram Singh,Bhopal,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.0,0.0,4998.0,2900,S003,Indore Square,Indore,Central,Phone,UPI
+OL00526,ORD10263,2025-02-13,C011,Arjun Gupta,Delhi,Delhi,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.15,284.85,1614.15,1050,S005,Delhi Market,Delhi,North,Online,Cash
+OL00527,ORD10264,2025-02-01,C014,Pooja Deshmukh,Amravati,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.15,1275.0,7225.0,5900,S005,Delhi Market,Delhi,North,Phone,Net Banking
+OL00528,ORD10264,2025-10-21,C015,Aditya Iyer,Chennai,Tamil Nadu,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.1,249.9,2249.1,1450,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00529,ORD10265,2025-09-15,C010,Meera Nair,Bengaluru,Karnataka,P009,Notebook Pack,Stationery,Office,299,130,2,0.15,89.7,508.3,260,S005,Delhi Market,Delhi,North,Online,UPI
+OL00530,ORD10265,2025-08-18,C003,Rahul Verma,Indore,Madhya Pradesh,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.0,0.0,2397.0,1170,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00531,ORD10266,2025-02-10,C011,Arjun Gupta,Delhi,Delhi,P007,Office Chair,Furniture,Office,8500,5900,5,0.2,8500.0,34000.0,29500,S002,Pune Mall,Pune,West,Online,Cash
+OL00532,ORD10266,2025-05-13,C006,Ananya Rao,Hyderabad,Telangana,P012,Backpack,Bags,Lifestyle,1599,850,1,0.15,239.85,1359.15,850,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00533,ORD10267,2025-06-16,C014,Pooja Deshmukh,Amravati,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.0,0.0,23000.0,17400,S005,Delhi Market,Delhi,North,Phone,Cash
+OL00534,ORD10267,2025-10-28,C009,Rohan Das,Kolkata,West Bengal,P007,Office Chair,Furniture,Office,8500,5900,1,0.0,0.0,8500.0,5900,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00535,ORD10268,2025-10-26,C013,Dev Malhotra,Jaipur,Rajasthan,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00536,ORD10268,2025-06-26,C015,Aditya Iyer,Chennai,Tamil Nadu,P007,Office Chair,Furniture,Office,8500,5900,1,0.1,850.0,7650.0,5900,S003,Indore Square,Indore,Central,Phone,Cash
+OL00537,ORD10269,2025-08-31,C001,Aarav Sharma,Nagpur,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.15,119.85,679.15,390,S003,Indore Square,Indore,Central,Phone,Net Banking
+OL00538,ORD10269,2025-01-20,C007,Karan Mehta,Mumbai,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.1,189.9,1709.1,1050,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00539,ORD10270,2025-01-11,C006,Ananya Rao,Hyderabad,Telangana,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.1,1150.0,10350.0,8700,S003,Indore Square,Indore,Central,Phone,UPI
+OL00540,ORD10270,2025-04-27,C003,Rahul Verma,Indore,Madhya Pradesh,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.05,1725.0,32775.0,26100,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00541,ORD10271,2025-11-06,C011,Arjun Gupta,Delhi,Delhi,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.1,6500.0,58500.0,51500,S002,Pune Mall,Pune,West,Phone,Net Banking
+OL00542,ORD10271,2025-09-22,C014,Pooja Deshmukh,Amravati,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,2,0.0,0.0,3798.0,2100,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00543,ORD10272,2025-12-30,C009,Rohan Das,Kolkata,West Bengal,P007,Office Chair,Furniture,Office,8500,5900,3,0.15,3825.0,21675.0,17700,S002,Pune Mall,Pune,West,Phone,UPI
+OL00544,ORD10272,2025-03-30,C004,Sneha Joshi,Nashik,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.1,249.9,2249.1,1450,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00545,ORD10273,2025-12-27,C004,Sneha Joshi,Nashik,Maharashtra,P005,24-inch Monitor,Monitors,Electronics,11500,8700,3,0.15,5175.0,29325.0,26100,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00546,ORD10273,2025-12-15,C001,Aarav Sharma,Nagpur,Maharashtra,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,2,0.1,499.8,4498.2,2900,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00547,ORD10274,2025-10-28,C009,Rohan Das,Kolkata,West Bengal,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.05,94.95,1804.05,1050,S003,Indore Square,Indore,Central,Phone,UPI
+OL00548,ORD10274,2025-05-26,C001,Aarav Sharma,Nagpur,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.15,1275.0,7225.0,5900,S001,Nagpur Central,Nagpur,West,Online,Credit Card
+OL00549,ORD10275,2025-11-28,C004,Sneha Joshi,Nashik,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S002,Pune Mall,Pune,West,Phone,UPI
+OL00550,ORD10275,2025-12-16,C001,Aarav Sharma,Nagpur,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.15,2160.0,12240.0,9600,S002,Pune Mall,Pune,West,Online,Credit Card
+OL00551,ORD10276,2025-05-10,C010,Meera Nair,Bengaluru,Karnataka,P005,24-inch Monitor,Monitors,Electronics,11500,8700,1,0.1,1150.0,10350.0,8700,S003,Indore Square,Indore,Central,In-Store,Net Banking
+OL00552,ORD10276,2025-05-10,C004,Sneha Joshi,Nashik,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.15,2160.0,12240.0,9600,S003,Indore Square,Indore,Central,In-Store,Cash
+OL00553,ORD10277,2025-02-22,C001,Aarav Sharma,Nagpur,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,2,0.15,89.7,508.3,260,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00554,ORD10277,2025-06-02,C011,Arjun Gupta,Delhi,Delhi,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.05,3250.0,61750.0,51500,S004,Hyderabad Hub,Hyderabad,South,Phone,Debit Card
+OL00555,ORD10278,2025-05-22,C005,Vikram Singh,Bhopal,Madhya Pradesh,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S003,Indore Square,Indore,Central,Online,UPI
+OL00556,ORD10278,2025-11-04,C007,Karan Mehta,Mumbai,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,2,0.2,199.6,798.4,420,S003,Indore Square,Indore,Central,Online,Net Banking
+OL00557,ORD10279,2025-06-01,C005,Vikram Singh,Bhopal,Madhya Pradesh,P007,Office Chair,Furniture,Office,8500,5900,1,0.0,0.0,8500.0,5900,S004,Hyderabad Hub,Hyderabad,South,Phone,Cash
+OL00558,ORD10279,2025-04-08,C006,Ananya Rao,Hyderabad,Telangana,P012,Backpack,Bags,Lifestyle,1599,850,2,0.2,639.6,2558.4,1700,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00559,ORD10280,2025-09-17,C005,Vikram Singh,Bhopal,Madhya Pradesh,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.0,0.0,799.0,390,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00560,ORD10280,2025-05-13,C012,Kavya Shah,Ahmedabad,Gujarat,P009,Notebook Pack,Stationery,Office,299,130,4,0.05,59.8,1136.2,520,S002,Pune Mall,Pune,West,Phone,UPI
+OL00561,ORD10281,2025-04-24,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.05,124.95,2374.05,1450,S003,Indore Square,Indore,Central,In-Store,Debit Card
+OL00562,ORD10281,2025-10-27,C005,Vikram Singh,Bhopal,Madhya Pradesh,P008,Study Desk,Furniture,Office,7200,4800,2,0.2,2880.0,11520.0,9600,S001,Nagpur Central,Nagpur,West,Phone,Cash
+OL00563,ORD10282,2025-11-14,C002,Priya Patel,Pune,Maharashtra,P008,Study Desk,Furniture,Office,7200,4800,2,0.2,2880.0,11520.0,9600,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00564,ORD10282,2025-06-02,C007,Karan Mehta,Mumbai,Maharashtra,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.0,0.0,52000.0,41000,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00565,ORD10283,2025-10-19,C015,Aditya Iyer,Chennai,Tamil Nadu,P008,Study Desk,Furniture,Office,7200,4800,1,0.2,1440.0,5760.0,4800,S002,Pune Mall,Pune,West,Online,UPI
+OL00566,ORD10283,2025-09-07,C006,Ananya Rao,Hyderabad,Telangana,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.0,0.0,499.0,210,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00567,ORD10284,2025-05-21,C004,Sneha Joshi,Nashik,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.1,239.7,2157.3,1170,S005,Delhi Market,Delhi,North,Online,Credit Card
+OL00568,ORD10284,2025-11-11,C007,Karan Mehta,Mumbai,Maharashtra,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.1,49.9,449.1,210,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
+OL00569,ORD10285,2025-01-20,C009,Rohan Das,Kolkata,West Bengal,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,4,0.05,499.8,9496.2,5800,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00570,ORD10285,2025-01-10,C011,Arjun Gupta,Delhi,Delhi,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.05,2600.0,49400.0,41000,S002,Pune Mall,Pune,West,In-Store,Credit Card
+OL00571,ORD10286,2025-02-22,C007,Karan Mehta,Mumbai,Maharashtra,P009,Notebook Pack,Stationery,Office,299,130,1,0.0,0.0,299.0,130,S005,Delhi Market,Delhi,North,Online,Debit Card
+OL00572,ORD10286,2025-05-29,C008,Isha Kulkarni,Aurangabad,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,2,0.05,159.9,3038.1,1700,S005,Delhi Market,Delhi,North,In-Store,Credit Card
+OL00573,ORD10287,2025-06-25,C015,Aditya Iyer,Chennai,Tamil Nadu,P008,Study Desk,Furniture,Office,7200,4800,3,0.0,0.0,21600.0,14400,S003,Indore Square,Indore,Central,In-Store,UPI
+OL00574,ORD10287,2025-04-27,C004,Sneha Joshi,Nashik,Maharashtra,P012,Backpack,Bags,Lifestyle,1599,850,1,0.0,0.0,1599.0,850,S002,Pune Mall,Pune,West,Phone,Cash
+OL00575,ORD10288,2025-03-28,C002,Priya Patel,Pune,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.2,379.8,1519.2,1050,S001,Nagpur Central,Nagpur,West,In-Store,Cash
+OL00576,ORD10288,2025-11-16,C001,Aarav Sharma,Nagpur,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,2,0.2,3920.0,15680.0,15200,S001,Nagpur Central,Nagpur,West,Online,UPI
+OL00577,ORD10289,2025-12-20,C002,Priya Patel,Pune,Maharashtra,P007,Office Chair,Furniture,Office,8500,5900,1,0.15,1275.0,7225.0,5900,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00578,ORD10289,2025-12-26,C003,Rahul Verma,Indore,Madhya Pradesh,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,1,0.2,499.8,1999.2,1450,S001,Nagpur Central,Nagpur,West,Online,Cash
+OL00579,ORD10290,2025-05-19,C010,Meera Nair,Bengaluru,Karnataka,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S002,Pune Mall,Pune,West,Phone,Cash
+OL00580,ORD10290,2025-03-02,C005,Vikram Singh,Bhopal,Madhya Pradesh,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.15,19500.0,110500.0,103000,S001,Nagpur Central,Nagpur,West,Online,Debit Card
+OL00581,ORD10291,2025-09-25,C004,Sneha Joshi,Nashik,Maharashtra,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.0,0.0,1899.0,1050,S004,Hyderabad Hub,Hyderabad,South,Phone,Net Banking
+OL00582,ORD10291,2025-04-17,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,1,0.0,0.0,7200.0,4800,S003,Indore Square,Indore,Central,Phone,UPI
+OL00583,ORD10292,2025-02-26,C014,Pooja Deshmukh,Amravati,Maharashtra,P010,Printer,Printers,Electronics,9800,7600,1,0.0,0.0,9800.0,7600,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00584,ORD10292,2025-02-21,C015,Aditya Iyer,Chennai,Tamil Nadu,P005,24-inch Monitor,Monitors,Electronics,11500,8700,2,0.05,1150.0,21850.0,17400,S002,Pune Mall,Pune,West,In-Store,Net Banking
+OL00585,ORD10293,2025-01-26,C002,Priya Patel,Pune,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.05,119.85,2277.15,1170,S001,Nagpur Central,Nagpur,West,Phone,Debit Card
+OL00586,ORD10293,2025-08-07,C012,Kavya Shah,Ahmedabad,Gujarat,P002,Laptop 15-inch,Computers,Electronics,65000,51500,3,0.0,0.0,195000.0,154500,S001,Nagpur Central,Nagpur,West,Online,Credit Card
+OL00587,ORD10294,2025-12-06,C011,Arjun Gupta,Delhi,Delhi,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.1,79.9,719.1,390,S003,Indore Square,Indore,Central,Phone,Debit Card
+OL00588,ORD10294,2025-02-17,C006,Ananya Rao,Hyderabad,Telangana,P006,USB-C Hub,Accessories,Electronics,1899,1050,1,0.1,189.9,1709.1,1050,S002,Pune Mall,Pune,West,In-Store,Debit Card
+OL00589,ORD10295,2025-07-17,C012,Kavya Shah,Ahmedabad,Gujarat,P008,Study Desk,Furniture,Office,7200,4800,2,0.0,0.0,14400.0,9600,S004,Hyderabad Hub,Hyderabad,South,Online,Credit Card
+OL00590,ORD10295,2025-12-23,C012,Kavya Shah,Ahmedabad,Gujarat,P001,Laptop 14-inch,Computers,Electronics,52000,41000,1,0.15,7800.0,44200.0,41000,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00591,ORD10296,2025-12-14,C008,Isha Kulkarni,Aurangabad,Maharashtra,P003,Wireless Mouse,Accessories,Electronics,799,390,1,0.05,39.95,759.05,390,S005,Delhi Market,Delhi,North,Phone,UPI
+OL00592,ORD10296,2025-12-17,C015,Aditya Iyer,Chennai,Tamil Nadu,P012,Backpack,Bags,Lifestyle,1599,850,2,0.1,319.8,2878.2,1700,S002,Pune Mall,Pune,West,Online,Net Banking
+OL00593,ORD10297,2025-08-14,C001,Aarav Sharma,Nagpur,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,2,0.0,0.0,130000.0,103000,S003,Indore Square,Indore,Central,Phone,Cash
+OL00594,ORD10297,2025-10-23,C012,Kavya Shah,Ahmedabad,Gujarat,P010,Printer,Printers,Electronics,9800,7600,5,0.2,9800.0,39200.0,38000,S002,Pune Mall,Pune,West,In-Store,Cash
+OL00595,ORD10298,2025-09-25,C012,Kavya Shah,Ahmedabad,Gujarat,P012,Backpack,Bags,Lifestyle,1599,850,1,0.2,319.8,1279.2,850,S005,Delhi Market,Delhi,North,Phone,Credit Card
+OL00596,ORD10298,2025-09-04,C006,Ananya Rao,Hyderabad,Telangana,P011,Water Bottle,Lifestyle,Lifestyle,499,210,1,0.15,74.85,424.15,210,S004,Hyderabad Hub,Hyderabad,South,Phone,UPI
+OL00597,ORD10299,2025-01-06,C011,Arjun Gupta,Delhi,Delhi,P003,Wireless Mouse,Accessories,Electronics,799,390,3,0.1,239.7,2157.3,1170,S005,Delhi Market,Delhi,North,Online,UPI
+OL00598,ORD10299,2025-09-09,C006,Ananya Rao,Hyderabad,Telangana,P004,Mechanical Keyboard,Accessories,Electronics,2499,1450,5,0.0,0.0,12495.0,7250,S003,Indore Square,Indore,Central,Phone,Credit Card
+OL00599,ORD10300,2025-10-09,C011,Arjun Gupta,Delhi,Delhi,P007,Office Chair,Furniture,Office,8500,5900,3,0.0,0.0,25500.0,17700,S004,Hyderabad Hub,Hyderabad,South,In-Store,Net Banking
+OL00600,ORD10300,2025-10-21,C008,Isha Kulkarni,Aurangabad,Maharashtra,P002,Laptop 15-inch,Computers,Electronics,65000,51500,1,0.0,0.0,65000.0,51500,S004,Hyderabad Hub,Hyderabad,South,In-Store,UPI
